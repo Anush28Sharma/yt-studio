@@ -1,0 +1,17 @@
+# Large media: keep out of git
+episodes/*/audio/*
+!episodes/*/audio/.gitkeep
+episodes/*/out/
+*.wav
+*.m4a
+*.mp3
+*.mp4
+*.mov
+
+# Secrets
+.env
+
+# Python / Node
+__pycache__/
+node_modules/
+.venv/
